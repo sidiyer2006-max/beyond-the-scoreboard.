@@ -1,0 +1,60 @@
+{
+  "model_type": "XGBoost Regressor (Extreme Gradient Boosting)",
+  "trained_at": "2026-11-08 10:15:57",
+  "dataset_samples": 1500,
+  "train_samples": 1200,
+  "test_samples": 300,
+  "evaluation_metrics": {
+    "r2_score": 0.9675,
+    "mae": 1.628,
+    "rmse": 2.061,
+    "train_test_split": "80 / 20"
+  },
+  "hyperparameters": {
+    "n_estimators": 140,
+    "max_depth": 5,
+    "learning_rate": 0.06,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0
+  },
+  "feature_importance": {
+    "attack_efficiency": 48.69,
+    "defensive_effectiveness": 27.21,
+    "rally_success_rate": 11.42,
+    "consistency_score": 4.91,
+    "unforced_errors": 2.44,
+    "service_errors": 1.78,
+    "avg_points_scored": 1.74,
+    "successful_returns": 0.84,
+    "successful_serves": 0.56,
+    "recent_win_rate": 0.4
+  },
+  "feature_means": {
+    "successful_serves": 14.473333333333333,
+    "service_errors": 2.0566666666666666,
+    "successful_returns": 24.807333333333332,
+    "rally_success_rate": 56.101866666666666,
+    "attack_efficiency": 57.77719999999999,
+    "defensive_effectiveness": 56.40546666666666,
+    "unforced_errors": 4.213333333333333,
+    "recent_win_rate": 59.242266666666666,
+    "consistency_score": 54.54333333333334,
+    "avg_points_scored": 16.4184
+  },
+  "feature_stds": {
+    "successful_serves": 3.935769608411535,
+    "service_errors": 1.4062149607721746,
+    "successful_returns": 6.629493168813067,
+    "rally_success_rate": 11.85377652315059,
+    "attack_efficiency": 12.790102083285623,
+    "defensive_effectiveness": 12.118154007655528,
+    "unforced_errors": 2.278145924823975,
+    "recent_win_rate": 13.445487010251835,
+    "consistency_score": 11.285476368920863,
+    "avg_points_scored": 4.199518076484072
+  },
+  "is_synthetic": true,
+  "note": "Prototype evaluation results computed on domain-specific synthetic Ball Badminton dataset."
+}
